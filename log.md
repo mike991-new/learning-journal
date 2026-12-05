@@ -22,5 +22,40 @@
         mkdir -p ~/dev && cd ~/dev
         git clone git@github.com:ВАШ_НИК/learning-journal.git
         cd learning-journal
+    
+    первый коммит
+        git add .
+        git commit -m "Add learning journal"
+        git push 
+
+    Установил в VS Code
+        Live Server — открывает HTML-файл в браузере с автоперезагрузкой при сохранении. Заложена на этап вёрстки, ставим сейчас.
+        Prettier — автоформатирование. В настройках включите «Format on Save».
+        ESLint — пока не нужен, но пусть будет с первого дня.
+        GitLens - показывает, кто и когда менял строки. Наука о git через него становится наглядной.
+
+    Минимальная конфигурация tmux
+        set -g mouse on
+        set -g history-limit 10000
+        set -g default-terminal "tmux-256color"
+
+    Горячие клавиши zshrc
+        alias gs="git status"
+        alias ga="git add"
+        alias gc="git commit -m"
+        alias gp="git push"
+        alias gl="git log --oneline --graph --decorate"
+    
+    Применил: source ~/.zshrc и tmux source-file ~/.tmux.conf.
+
+    Раскладка на будущее: окно 1 — код/редактор, окно 2 — git, окно 3 — сервер. Пока достаточно просто уметь создавать и переключать окна.       
+
+    Знакомство с LazyVim
+        режим вставки клавиша i 
+        выход клавиша Esc   
+        сохранить :w 
+        выйте :q 
+
+
 
 Не получилось:
