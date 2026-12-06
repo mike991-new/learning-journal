@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="utf-8" />
@@ -9,12 +9,22 @@
     <header>
       <h1>Михаил Кочетов</h1>
       <p>Начинающий фронтенд-разработчик</p>
+      <nav>
+        <ul>
+          <li><a href="#about-heading">Обо мне</a></li>
+          <li><a href="#skills-heading">навыки</a></li>
+          <li><a href="#projects-heading">контакты</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main>
       <section aria-labelledby="about-heading">
         <h2 id="about-heading">Обо мне</h2>
-        <p>Изучаю HTML, CSS, JavaScript и строю первые проекты. Люблю понятную структуру и чистый код.</p>
+        <p>
+          Изучаю HTML, CSS, JavaScript и строю первые проекты. Люблю понятную
+          структуру и чистый код.
+        </p>
       </section>
 
       <section aria-labelledby="skills-heading">
@@ -37,14 +47,42 @@
       <form>
         <div>
           <label for="name">Ваше имя:</label>
-          <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Иван Иванов"
+            required
+          />
         </div>
-    
+
         <div>
           <label for="email">Ваш email:</label>
-          <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ivan@example.com"
+            required
+          />
         </div>
-    
+
+<section>
+  <h2>Новая секция</h2>
+  <p>описание секции</p>
+  <ul>
+    <li>Элемент списка</li>
+    <li>Элемент списка</li>
+    <li>Элемент списка</li>
+  </ul>
+</section>
+
+        <div>
+          <label for="message">Сообщение:</label>
+          <textarea name="message" id="message" placeholder="Ваш текст..." required></textarea>
+        </div>
+
+
         <button type="submit">Отправить сообщение</button>
       </form>
     </section>
